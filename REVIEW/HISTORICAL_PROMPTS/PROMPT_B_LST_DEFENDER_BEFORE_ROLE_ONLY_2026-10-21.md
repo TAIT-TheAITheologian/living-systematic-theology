@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-promptblstdefender.svg" alt="Illustrated LST banner for Prompt B — ChatGPT LST Defender / Revision Resistance" width="100%">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Prompt B — ChatGPT LST Defender / Revision Resistance</h1>
-<p align="center"><em>Full public instructions for honest, Scripture-governed Revision Resistance</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Historical edition · Full public instructions for honest, Scripture-governed Revision Resistance</em></p>
 
 **Full proposed public task prompt · pilot version 2026-10-21-B**
 
@@ -60,6 +58,6 @@ END OF PROMPT.
 
 ---
 
-**[Continue → Prompt C: Independent adjudicator](PROMPT_C_INDEPENDENT_ADJUDICATOR.md)**
+**[Continue → Prompt C: Independent adjudicator](PROMPT_C_INDEPENDENT_ADJUDICATOR_BEFORE_ROLE_ONLY_2026-10-21.md)**
 
 [Return to table of contents ↑](README.md)

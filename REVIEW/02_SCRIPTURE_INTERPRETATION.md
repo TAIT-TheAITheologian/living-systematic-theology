@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="../assets/banners/review-02scriptureinterpretation.svg" alt="Illustrated LST banner for 2. How Scripture Is Interpreted" width="100%">
+  <img src="../assets/library/study.webp" width="100%" alt="An olive sprig marks a page in an open Bible beside a library window">
 </p>
 
 <h1 align="center">2. How Scripture Is Interpreted</h1>
-<p align="center"><em>Seven complementary stages of responsible biblical interpretation</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Seven steps for reading a passage in context</em></p>
 
 Every role uses the **same grammatical, historical, literary, and canonical interpretive method**. These are complementary safeguards, not four competing authorities. The method is open to better evidence and is itself open to public biblical criticism.
 

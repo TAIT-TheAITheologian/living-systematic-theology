@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">How to challenge LST</h1>
+<p align="center"><em>From a passage of Scripture to a public challenge</em></p>
 
-# How to challenge LST
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a> · <a href="../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 You can challenge a claim without a theology degree or an AI tool. Start with one passage and the claim you think it corrects.
 

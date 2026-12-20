@@ -1,4 +1,9 @@
-# LST Issue #33 — Four-AI Examination Archive
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">LST Issue #33 — Four-AI Examination Archive</h1>
+<p align="center"><em>The scope of LST version 2.7</em></p>
 
 **Original and ONLY substantive challenge issue:** [#33 — LST 2.7 theological coverage](https://github.com/kenkibbey/living-systematic-theology/issues/33).
 

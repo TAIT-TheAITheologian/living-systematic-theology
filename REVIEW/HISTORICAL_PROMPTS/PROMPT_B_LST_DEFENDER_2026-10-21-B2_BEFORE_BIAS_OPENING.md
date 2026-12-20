@@ -1,6 +1,9 @@
-# Prompt B — LST Defender / Revision Resistance
+<p align="center">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-**Reusable public role prompt · 2026-10-21-B2 · Suggested AI: CHATGPT**
+<h1 align="center">Prompt B — LST Defender / Revision Resistance</h1>
+<p align="center"><em>Historical edition · Reusable public role prompt · 2026-10-21-B2 · Suggested AI: CHATGPT</em></p>
 
 This prompt explains the AI's **standing role**, not a command to start a specific examination. Paste it into a **separate new chat thread**, then supply the listed case materials. If required materials are missing, request them or mark the result incomplete. Do not invent a challenge.
 

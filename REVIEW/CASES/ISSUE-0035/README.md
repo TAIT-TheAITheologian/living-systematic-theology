@@ -1,4 +1,9 @@
-# LST Issue #35 — Four-AI Examination Archive
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">LST Issue #35 — Four-AI Examination Archive</h1>
+<p align="center"><em>Eternal conscious punishment and the strength of the evidence</em></p>
 
 **Original and ONLY substantive challenge issue:** [#35 — LST 2.8 confidence challenge: does eternal conscious punishment warrant promotion to defended synthesis?](https://github.com/kenkibbey/living-systematic-theology/issues/35)
 

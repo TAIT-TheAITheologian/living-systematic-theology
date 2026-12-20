@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/lstglossary.svg" alt="Illustrated LST banner for LST Plain-Language Glossary" width="100%">
+  <img src="assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
 </p>
 
 <h1 align="center">LST Plain-Language Glossary</h1>
-<p align="center"><em>Plain-language explanations for careful theological reading</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>A guide to the words used in Living Systematic Theology</em></p>
 
 This is a **reader's aid**, not a replacement for the [Creed](LST_CREED.md) or [full Systematic](LIVING_SYSTEMATIC_THEOLOGY.md). Some words have different meanings across Christian traditions. The linked sections show what LST actually argues.
 

@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">How a challenge is reviewed</h1>
+<p align="center"><em>How the review team examines both readings of a passage</em></p>
 
-# How a challenge is reviewed
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a> · <a href="../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 [Bring a challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Read past cases](CASES/README.md) · [Find the prompts](#review-instructions)
 

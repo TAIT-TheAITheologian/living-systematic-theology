@@ -1,5 +1,9 @@
-# How Distinctive Is Living Systematic Theology?
-## A Source-Checked Comparison of Revisable Christian Theology and Public Review Practices
+<p align="center">
+  <img src="../assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
+</p>
+
+<h1 align="center">How Distinctive Is Living Systematic Theology?</h1>
+<p align="center"><em><a name="a-source-checked-comparison-of-revisable-christian-theology-and-public-review-practices"></a>A Source-Checked Comparison of Revisable Christian Theology and Public Review Practices</em></p>
 
 **Research note · October 21, 2026 · LST baseline: Version 2.9 / Revision 50**  
 **Status: Non-governing, AI-assisted comparative research; not independent academic peer review**  

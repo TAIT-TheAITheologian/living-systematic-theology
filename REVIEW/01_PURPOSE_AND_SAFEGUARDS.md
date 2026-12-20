@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-01purposeandsafeguards.svg" alt="Illustrated LST banner for 1. Purpose and Safeguards" width="100%">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">1. Purpose and Safeguards</h1>
-<p align="center"><em>Biblical truth before institutional loyalty, with clear safeguards against bias</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Safeguards against bias when a reader challenges LST</em></p>
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 

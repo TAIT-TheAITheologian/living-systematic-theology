@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-promptcindependentadjudicator.svg" alt="Illustrated LST banner for Prompt C — Independent Scriptural Adjudicator" width="100%">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Prompt C — Independent Scriptural Adjudicator</h1>
-<p align="center"><em>Full public instructions for a neutral evaluation of competing cases</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Historical edition · Full public instructions for a neutral evaluation of competing cases</em></p>
 
 **Full proposed public task prompt · pilot version 2026-10-21-C**
 
@@ -62,6 +60,6 @@ Record the exact model/provider, date, full source packet, any auxiliary instruc
 
 ---
 
-**[Continue → Prompt D: Independent verifier](PROMPT_D_INDEPENDENT_VERIFIER.md)**
+**[Continue → Prompt D: Independent verifier](PROMPT_D_INDEPENDENT_VERIFIER_BEFORE_ROLE_ONLY_2026-10-21.md)**
 
 [Return to table of contents ↑](README.md)

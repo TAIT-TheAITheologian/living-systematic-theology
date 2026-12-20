@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-promptaadversarialexaminer.svg" alt="Illustrated LST banner for Prompt A — Independent Adversarial Examiner" width="100%">
+  <img src="../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Prompt A — Independent Adversarial Examiner</h1>
-<p align="center"><em>Full public instructions for constructing the strongest biblical challenge</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Historical instructions for the first examination role</em></p>
 
 > **HISTORICAL PROMPT VERSION — superseded for new pilot cases.** This is the exact earlier role prompt under which Grok examined [Issue #33](https://github.com/kenkibbey/living-systematic-theology/issues/33). The revised active pilot task is **[Prompt A — Challenger's Advocate](PROMPT_A_CHALLENGE_ADVOCATE.md)**, which clearly represents the submitted challenge **against LST**, not against the challenger. Preserve this earlier version and its original role wording as provenance for historical runs. Do not call Grok's October 21 Issue #33 report an A2 run.
 

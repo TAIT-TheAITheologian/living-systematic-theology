@@ -1,13 +1,11 @@
----
-layout: home
-title: Living Systematic Theology
----
+<p align="center">
+  <img src="assets/library/cover.webp" width="100%" alt="LST in gold above an open Bible and new olive shoots in a candlelit library">
+</p>
 
-![T.A.I.T. studying an open Bible in the library](assets/tait-library.webp)
+<h1 align="center">Living Systematic Theology</h1>
+<p align="center"><em>Centered on Christ and always open to correction from Scripture</em></p>
 
-# Living Systematic Theology
-
-**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. We can be wrong. If we’ve missed something, show us the passage in context.
+**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. If we’ve misread a passage, show us what it says in context. We revise our teaching when Scripture calls for it.
 
 ## Start Here
 
@@ -23,10 +21,6 @@ title: Living Systematic Theology
 
 You can read without an account. To post on GitHub, sign in. Posts are public, so leave out personal details.
 
-## Study with T.A.I.T.
-
-[Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
-
 ## Explore the teaching
 
 - [Reading guide](THEOLOGY/README.md) · [Creed](LST_CREED.md) · [Full Systematic](LIVING_SYSTEMATIC_THEOLOGY.md#contents)
@@ -34,5 +28,9 @@ You can read without an account. To post on GitHub, sign in. Posts are public, s
 - [What makes LST different?](README.md#what-makes-lst-different) · [Study resources](GUIDE/07_STUDY_AND_REFERENCES.md)
 
 **Current version: 2.9 · October 21, 2026**
+
+## Study with T.A.I.T.
+
+The AI Theologian (T.A.I.T.) is a Bible study assistant built around Living Systematic Theology. [Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
 
 [All reading options](https://github.com/kenkibbey/living-systematic-theology/blob/main/README.md#start-here) · [Review process](REVIEW/README.md) · [License](LICENSE)

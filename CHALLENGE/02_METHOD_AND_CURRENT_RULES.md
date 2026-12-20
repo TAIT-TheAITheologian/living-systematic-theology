@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">How we test a challenge</h1>
+<p align="center"><em>How we weigh the biblical case for keeping or changing a claim</em></p>
 
-# How we test a challenge
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a> · <a href="../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 This is the public explanation of LST's **current** approach. The current Systematic governs theology, and [CONTRIBUTING](../CONTRIBUTING.md) contains the **binding public challenge and continuing review rules**.
 

@@ -1,4 +1,9 @@
-# Comparative Research and Methodology Notes
+<p align="center">
+  <img src="../assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
+</p>
+
+<h1 align="center">Comparative Research and Methodology Notes</h1>
+<p align="center"><em>Studies that inform how LST examines and revises its claims</em></p>
 
 Research in this folder **informs** Living Systematic Theology; it **does not govern doctrine or method**. The current [Systematic](../LIVING_SYSTEMATIC_THEOLOGY.md) and the applicable governing LST documents take precedence.
 

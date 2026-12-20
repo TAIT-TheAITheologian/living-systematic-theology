@@ -1,4 +1,9 @@
-# Issue #33 — Gemini Prompt D submission (source-access limited)
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Issue #33 — Gemini Prompt D submission (source-access limited)</h1>
+<p align="center"><em><a href="README.md">Case 33</a> · The scope of LST version 2.7</em></p>
 
 **Original challenge:** [Issue #33](https://github.com/kenkibbey/living-systematic-theology/issues/33)  
 **Case archive:** [README](README.md)  

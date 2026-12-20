@@ -1,6 +1,9 @@
-# Election and foreseen faith
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-[Issue #41](https://github.com/kenkibbey/living-systematic-theology/issues/41) · 0041-R01 · 14 December 2026 · LST 2.9
+<h1 align="center">Election and foreseen faith</h1>
+<p align="center"><em><a href="https://github.com/kenkibbey/living-systematic-theology/issues/41">Issue #41</a> · 0041-R01 · 14 December 2026 · LST 2.9</em></p>
 
 **Partially sustained.** Round complete. The issue remains open for further evidence. No change to LST has been approved or implemented through this review.
 

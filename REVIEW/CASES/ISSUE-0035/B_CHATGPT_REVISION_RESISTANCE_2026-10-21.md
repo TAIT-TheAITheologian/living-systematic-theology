@@ -1,4 +1,9 @@
-# Issue #35 — Prompt B: LST Defender / Revision Resistance
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Issue #35 — Prompt B: LST Defender / Revision Resistance</h1>
+<p align="center"><em><a href="README.md">Case 35</a> · Eternal conscious punishment and the strength of the evidence</em></p>
 
 **Date:** 2026-10-21. **Role:** ChatGPT (GPT-6), project-assisted defense attorney, with mandatory self-cross-examination. **Status:** Provisional, not an official ruling or adopted revision. **Canon:** Sixty-six books of the Protestant Bible; Scripture is doctrinal authority.
 

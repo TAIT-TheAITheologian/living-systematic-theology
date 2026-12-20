@@ -1,7 +1,16 @@
-# LIVING SYSTEMATIC THEOLOGY
-*A Christ-Centered, Scripture-Governed, Continuously Reforming Systematic Theology*
-**VERSION 2.9**
-October 21, 2026
+<p align="center">
+  <img src="assets/library/study.webp" width="100%" alt="An olive sprig marks a page in an open Bible beside a library window">
+</p>
+
+<h1 align="center">Living Systematic Theology</h1>
+<p align="center"><em>A Christ-Centered, Scripture-Governed, Continuously Reforming Systematic Theology</em></p>
+
+<div align="center">
+
+***VERSION 2.9** · October 21, 2026*
+
+</div>
+
 Living Systematic Theology (LST) is a fallible systematic theology deliberately constructed so that Scripture can continually master it. The theology may be corrected, qualified, reorganized, or abandoned at any point where the written Word of God requires it. Scripture does not evolve with LST. LST evolves under Scripture.
 The word living describes the posture of the theology, not the status of the canon. The sixty-six books of the Old and New Testaments are the inspired, truthful, authoritative, and sufficient written Word of God. LST claims no continuing revelation, no new canon, and no divine guarantee for its own conclusions. Its life consists in continual examination, repentance from error, refinement of inference, and renewed submission to what God has already spoken.
 Jesus Christ is the indispensable personal and mediatorial center of the biblical drama. Scripture presents Him as the eternal Son, the promised Seed, Davidic King, suffering Servant, true temple, great High Priest, once-for-all sacrifice, risen Lord, last Adam, and the One in whom God's purposes are summed up and brought to their appointed fulfillment. LST distinguishes that Christ-centered confession from the further systematic question of how Scripture orders God's glory, divine-human communion, and kingdom at the highest level of its canonical purpose. Those realities are strongly established; their exact ranking remains a matter of synthesis rather than a verse Scripture states as a technical hierarchy.

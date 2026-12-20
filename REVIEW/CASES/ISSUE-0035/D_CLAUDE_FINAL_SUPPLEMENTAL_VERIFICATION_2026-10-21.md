@@ -1,6 +1,9 @@
-# Issue #35 — Final Prompt D Supplemental Verification (Claude)
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-## Verification of Grok's Prompt C Supplemental Judicial Adjudication
+<h1 align="center">Issue #35 — Final Prompt D Supplemental Verification (Claude)</h1>
+<p align="center"><em><a name="verification-of-groks-prompt-c-supplemental-judicial-adjudication"></a>Verification of Grok's Prompt C Supplemental Judicial Adjudication</em></p>
 
 **Verifies:** `C_GROK_SUPPLEMENTAL_ADJUDICATION_2026-10-21.md` (Grok 4.7, xAI; archived at commit `5ecbec6`).
 **Related Prompt D records, all preserved unchanged:**

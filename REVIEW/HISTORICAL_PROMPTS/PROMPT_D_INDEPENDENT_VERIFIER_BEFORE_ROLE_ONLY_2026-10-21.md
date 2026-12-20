@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-promptdindependentverifier.svg" alt="Illustrated LST banner for Prompt D — Independent Adjudication Verifier" width="100%">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Prompt D — Independent Adjudication Verifier</h1>
-<p align="center"><em>Full public instructions for independently checking an AI verdict</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Historical edition · Full public instructions for independently checking an AI verdict</em></p>
 
 **Full proposed public task prompt · pilot version 2026-10-21-D**
 
@@ -61,7 +59,7 @@ An actual verification can be reported only after this full prompt, the complete
 
 ---
 
-**[Continue → Public Pilot Test Runbook](PILOT_RUNBOOK.md)**
+**[Continue → Public Pilot Test Runbook](../PILOT_RUNBOOK.md)**
 
-[Return to main Start Here ↑](../README.md#start-here) · [Return to AI review contents ↑](README.md)
+[Return to main Start Here ↑](../../README.md#start-here) · [Return to AI review contents ↑](README.md)
 

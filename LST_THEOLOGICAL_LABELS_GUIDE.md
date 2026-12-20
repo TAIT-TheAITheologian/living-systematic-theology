@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/lsttheologicallabelsguide.svg" alt="Illustrated LST banner for LST Theological Labels Guide" width="100%">
+  <img src="assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
 </p>
 
 <h1 align="center">LST Theological Labels Guide</h1>
-<p align="center"><em>Where LST aligns with traditions—and where Scripture requires distinctions</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Where LST agrees with familiar traditions and where it differs</em></p>
 
 ## What This Guide Is
 

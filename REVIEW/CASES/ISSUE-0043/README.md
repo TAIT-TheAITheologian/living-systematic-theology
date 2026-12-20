@@ -1,6 +1,9 @@
-# The sincere call and hardening
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-[Issue #43](https://github.com/kenkibbey/living-systematic-theology/issues/43) · 0043-R01 · 14 December 2026 · LST 2.9
+<h1 align="center">The sincere call and hardening</h1>
+<p align="center"><em><a href="https://github.com/kenkibbey/living-systematic-theology/issues/43">Issue #43</a> · 0043-R01 · 14 December 2026 · LST 2.9</em></p>
 
 **Existing position retained.** Round complete. The issue remains open for further evidence. No change to LST has been approved or implemented through this review.
 

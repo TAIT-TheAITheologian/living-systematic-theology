@@ -1,6 +1,9 @@
-# Divine drawing in John 6 and John 12
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-[Issue #44](https://github.com/kenkibbey/living-systematic-theology/issues/44) · 0044-R01 · 14 December 2026 · LST 2.9
+<h1 align="center">Divine drawing in John 6 and John 12</h1>
+<p align="center"><em><a href="https://github.com/kenkibbey/living-systematic-theology/issues/44">Issue #44</a> · 0044-R01 · 14 December 2026 · LST 2.9</em></p>
 
 **Sustained for expanded coverage.** Round complete. The issue remains open for further evidence. No change to LST has been approved or implemented through this review.
 

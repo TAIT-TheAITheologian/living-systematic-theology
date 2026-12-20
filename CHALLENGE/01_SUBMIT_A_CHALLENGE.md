@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md)
+<h1 align="center">Challenge a claim</h1>
+<p align="center"><em>One claim, one passage and the case for reading it differently</em></p>
 
-# Challenge a claim
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a></p>
 
 **Which passage did we miss?** Show us where Living Systematic Theology (LST) gets it wrong. What does the passage say in context?
 

@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="../assets/banners/guide-05howtochallenge.svg" alt="Illustrated LST banner for Step 5 — How to Challenge LST" width="100%">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">Step 5 — How to Challenge LST</h1>
-<p align="center"><em>A Scripture-governed reading path: clear, careful, and open to examination</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>How to make a biblical case for a correction</em></p>
 
 **You do not need to be a professional theologian.** Any reader may challenge a claim they believe Scripture shows to be wrong, incomplete, overstated, or understated.
 

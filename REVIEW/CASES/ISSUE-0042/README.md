@@ -1,6 +1,9 @@
-# Irreversible judgment and reconciliation
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-[Issue #42](https://github.com/kenkibbey/living-systematic-theology/issues/42) · 0042-R01 · 14 December 2026 · LST 2.9
+<h1 align="center">Irreversible judgment and reconciliation</h1>
+<p align="center"><em><a href="https://github.com/kenkibbey/living-systematic-theology/issues/42">Issue #42</a> · 0042-R01 · 14 December 2026 · LST 2.9</em></p>
 
 **Sustained for clarification.** Round complete. The issue remains open for further evidence. No change to LST has been approved or implemented through this review.
 

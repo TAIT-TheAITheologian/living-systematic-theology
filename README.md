@@ -1,8 +1,11 @@
-![T.A.I.T. studying an open Bible in the library](assets/tait-library.webp)
+<p align="center">
+  <img src="assets/library/cover.webp" width="100%" alt="LST in gold above an open Bible and new olive shoots in a candlelit library">
+</p>
 
-# Living Systematic Theology
+<h1 align="center">Living Systematic Theology</h1>
+<p align="center"><em>Centered on Christ and always open to correction from Scripture</em></p>
 
-**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. We can be wrong. If we’ve missed something, show us the passage in context.
+**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. If we’ve misread a passage, show us what it says in context. We revise our teaching when Scripture calls for it.
 
 ## Start Here
 
@@ -17,10 +20,6 @@
 **[See what changed and why](HISTORY/README.md)**
 
 You can read without an account. To post on GitHub, sign in. Posts are public, so leave out personal details.
-
-## Study with T.A.I.T.
-
-[Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
 
 ## Explore the teaching
 
@@ -43,6 +42,10 @@ You can read without an account. To post on GitHub, sign in. Posts are public, s
 [How a challenge works](CHALLENGE/README.md) · [Read past cases](REVIEW/CASES/README.md) · [Report a typo or broken link](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=question-correction.yml)
 
 Ken Kibbey maintains LST with AI assistance. For new rounds under the December 16, 2026 rules, [four AI examiners and a separate final AI judge](REVIEW/README.md) review the evidence. Ken accepts or declines the judgment and controls any publication. AI has no theological authority. [Read the review rules](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge).
+
+## Study with T.A.I.T.
+
+The AI Theologian (T.A.I.T.) is a Bible study assistant built around Living Systematic Theology. [Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
 
 ## What makes LST different?
 

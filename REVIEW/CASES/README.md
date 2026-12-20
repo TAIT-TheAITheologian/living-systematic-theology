@@ -1,4 +1,9 @@
-# Four-AI Review Reports — Archive Index
+<p align="center">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Four-AI Review Reports — Archive Index</h1>
+<p align="center"><em>Read the arguments, findings and responses for each challenge</em></p>
 
 The GitHub challenge **issue itself** is the only public issue created for each doctrinal or coverage challenge. This folder contains publicly inspectable, version-controlled Markdown files preserving the complete AI role reports associated with those issues. It is an archive and audit trail, **not** an additional issue queue or doctrinal authority.
 

@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/contributing.svg" alt="Illustrated LST banner for Contributing to Living Systematic Theology" width="100%">
+  <img src="assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">Contributing to Living Systematic Theology</h1>
-<p align="center"><em>How to ask questions, challenge claims, and participate constructively</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>How to ask a question, challenge a claim or offer a correction</em></p>
 
 Living Systematic Theology welcomes serious biblical challenge.
 

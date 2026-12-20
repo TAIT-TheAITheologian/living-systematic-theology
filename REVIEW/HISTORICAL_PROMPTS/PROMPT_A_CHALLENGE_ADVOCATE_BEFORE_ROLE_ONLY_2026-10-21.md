@@ -1,16 +1,15 @@
 <p align="center">
-  <img src="../assets/banners/review-promptaadversarialexaminer.svg" alt="Prompt A — Challenger's Advocate" width="100%">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Prompt A — Challenger's Advocate</h1>
-<p align="center"><em>The strongest fair, Scripture-grounded presentation of the submitted challenge to LST</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Fair representation matters · Every claim remains testable ✦</p>
+<p align="center"><em>Historical edition · The strongest fair, Scripture-grounded presentation of the submitted challenge to LST</em></p>
 
 **Proposed four-AI pilot task prompt · version 2026-10-21-A2 · Challenger-advocacy clarification**
 
 **Role:** Grok or another assigned model. **The challenger is not your opponent.** You are the *advocate for the issue's biblical case against the current LST formulation*, not an advocate for LST, not the neutral adjudicator, and not someone empowered to revise LST. Your duty is advocacy constrained by biblical evidence and fair source treatment, not unconditional defense of every assertion in the challenge.
 
-**Historical transparency:** This clarifies and supersedes the former name, *Prompt A — Independent Adversarial Examiner* (version 2026-10-21-A). That earlier prompt remains [available as a historical task prompt](PROMPT_A_ADVERSARIAL_EXAMINER.md). Reports actually produced under version A must retain that original provenance label; never retroactively claim they ran under A2. The change is to the **proposed pilot**, not official challenge policy.
+**Historical transparency:** This clarifies and supersedes the former name, *Prompt A — Independent Adversarial Examiner* (version 2026-10-21-A). That earlier prompt remains [available as a historical task prompt](../PROMPT_A_ADVERSARIAL_EXAMINER.md). Reports actually produced under version A must retain that original provenance label; never retroactively claim they ran under A2. The change is to the **proposed pilot**, not official challenge policy.
 
 ## Copyable Prompt A — use the complete task below
 
@@ -63,12 +62,12 @@ For each new public issue admitted to substantive pilot review, **Prompt A is in
 > **Prompt A — Challenger's Advocate: Review published**  
 > The challenge has received a dedicated independent AI case-building examination. Grok's assigned role was to present the submitter's argument in its strongest biblically defensible form **against LST**, while disclosing any weaknesses or limitations. **[Link to complete public review record]**. This is not an official verdict. The original challenge remains in the author's own words, and the case proceeds next to LST's project-assisted Revision Resistance defender under Prompt B.
 
-Never invent a link or claim that a report is published before a verified write. The **only GitHub Issue** for each challenge is the original submission. Link its short AI progress comments to the verified Markdown files in `REVIEW/CASES/ISSUE-XXXX/` and link each file back to the original challenge. The [Issue #33 archive](CASES/ISSUE-0033/README.md) is the format to follow. Do not promise that no administrative/participant comments can appear before the A comment, and do not apply the revised naming retroactively to prior outputs.
+Never invent a link or claim that a report is published before a verified write. The **only GitHub Issue** for each challenge is the original submission. Link its short AI progress comments to the verified Markdown files in `REVIEW/CASES/ISSUE-XXXX/` and link each file back to the original challenge. The [Issue #33 archive](../CASES/ISSUE-0033/README.md) is the format to follow. Do not promise that no administrative/participant comments can appear before the A comment, and do not apply the revised naming retroactively to prior outputs.
 
 Record the actual AI/model/date, public prompt version, available material, any custom instructions, task adaptations, source-access limitations, report link and first substantive AI response link. A challenger is entitled to rebut the official adjudication under the existing GitHub procedures; Prompt A's advocacy is not that official adjudication.
 
 ---
 
-**[Continue → Prompt B: LST Defender / Revision Resistance](PROMPT_B_LST_DEFENDER.md)**
+**[Continue → Prompt B: LST Defender / Revision Resistance](PROMPT_B_LST_DEFENDER_BEFORE_ROLE_ONLY_2026-10-21.md)**
 
 [Return to Four-AI contents ↑](README.md)

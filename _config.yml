@@ -18,6 +18,11 @@ exclude:
 # Jekyll Pages to assign a layout to chapter presentation pages.
 defaults:
   - scope:
+      path: "index.md"
+    values:
+      layout: "home"
+      title: "Living Systematic Theology"
+  - scope:
       path: "THEOLOGY/CHAPTERS"
       type: "pages"
     values:

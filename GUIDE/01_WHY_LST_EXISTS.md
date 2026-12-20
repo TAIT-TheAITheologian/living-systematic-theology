@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/guide-01whylstexists.svg" alt="Illustrated LST banner for Step 1 — Why Living Systematic Theology Exists" width="100%">
+  <img src="../assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
 </p>
 
 <h1 align="center">Step 1 — Why Living Systematic Theology Exists</h1>
-<p align="center"><em>A Scripture-governed reading path: clear, careful, and open to examination</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Why a statement of faith must remain open to biblical correction</em></p>
 
 Living Systematic Theology (LST) is a fallible attempt to understand and express the theology of Scripture as faithfully as possible. **The Bible does not change with LST. LST must change wherever Scripture requires it.**
 

@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/study.webp" width="100%" alt="An olive sprig marks a page in an open Bible beside a library window">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">How sure are we?</h1>
+<p align="center"><em>What we affirm, what we infer and what remains open</em></p>
 
-# How sure are we?
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a> · <a href="../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 **Current Systematic: Version 2.9 (October 21, 2026).** This is a navigational index of selected major claims, **not a replacement for the chapter's detailed wording**. Some chapters contain different claims at different confidence levels; a grade attaches to an exact proposition, not to a whole chapter.
 

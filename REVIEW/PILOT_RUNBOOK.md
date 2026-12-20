@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="../assets/banners/review-pilotrunbook.svg" alt="Illustrated LST banner for Four-AI Independent Review — Pilot Test Register and Runbook" width="100%">
+  <img src="../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
 </p>
 
 <h1 align="center">Review quality checks and historical pilot register</h1>
-<p align="center"><em>Reproducible checks for the four roles</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Checks for the four examiners and a record of the early trials</em></p>
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 

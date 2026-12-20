@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="../assets/banners/review-04verdictsandaccountability.svg" alt="Illustrated LST banner for 4. Verdicts, Corrections, and Public Accountability" width="100%">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">4. Verdicts, Corrections, and Public Accountability</h1>
-<p align="center"><em>Evidence-based decisions and a traceable public record</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>How the public record connects a decision to the evidence</em></p>
 
 ## The judgment must be based on Scripture
 

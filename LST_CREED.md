@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/lstcreed.svg" alt="Illustrated LST banner for LIVING SYSTEMATIC THEOLOGY CREEDAL SUMMARY" width="100%">
+  <img src="assets/library/study.webp" width="100%" alt="An olive sprig marks a page in an open Bible beside a library window">
 </p>
 
-<h1 align="center">LIVING SYSTEMATIC THEOLOGY CREEDAL SUMMARY</h1>
-<p align="center"><em>A confession aligned with the current Living Systematic Theology</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<h1 align="center">Living Systematic Theology Creedal Summary</h1>
+<p align="center"><em>A confession of what Living Systematic Theology teaches</em></p>
 
 This Creed summarizes the current Living Systematic Theology and is subordinate to Scripture. It is not a second authority. The LST Systematic governs this Creed; Scripture governs both. It names what LST presently believes the Scriptures teach, at the confidence the texts warrant. Where LST uses a systematic term, it says so. Where a text remains underdetermined, the Creed leaves the pressure visible.
 

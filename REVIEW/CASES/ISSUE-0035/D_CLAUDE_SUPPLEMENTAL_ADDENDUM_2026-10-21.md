@@ -1,6 +1,9 @@
-# Issue #35 — Prompt D Supplemental Verification Addendum (Claude)
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-## October 8, 2026 comparative examination, and the Revision 36 / G3 source
+<h1 align="center">Issue #35 — Prompt D Supplemental Verification Addendum (Claude)</h1>
+<p align="center"><em><a name="october-8-2026-comparative-examination-and-the-revision-36--g3-source"></a>October 8, 2026 comparative examination, and the Revision 36 / G3 source</em></p>
 
 **Supplements:** `D_CLAUDE_INDEPENDENT_VERIFICATION_2026-10-21.md`, the original Prompt D V1–V8 report. That report is preserved **unchanged** as the historical record (archived at commit `1183325`). This addendum corrects and extends it; it does not rewrite it.
 **Supersedes:** an earlier draft (G3 search only) that was given to the owner for review and never published. Its G3 content is carried into Part 1 here.

@@ -1,5 +1,9 @@
-# Prompt C — Independent Scriptural Judge Examination
-## GitHub Issue #35 — Eternal Conscious Punishment
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Prompt C — Independent Scriptural Judge Examination</h1>
+<p align="center"><em><a name="github-issue-35--eternal-conscious-punishment"></a>GitHub Issue #35 — Eternal Conscious Punishment</em></p>
 
 **Provider/model:** Grok 4.7 (xAI)  
 **Examination date:** 21 October 2026  

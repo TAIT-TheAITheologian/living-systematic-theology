@@ -1,13 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/lstofficialaiauditorprompt.svg" alt="Illustrated LST banner for Official LST AI Auditor Prompt" width="100%">
+  <img src="assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">Official LST AI Auditor Prompt</h1>
-<p align="center"><em>Public Revision Resistance pre-submission examination</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
-
-<p align="center"><strong>Public Revision Resistance Pre-Submission Examination</strong></p>
+<p align="center"><em>A way to test a biblical challenge before you submit it</em></p>
 
 This is the **official public, reusable prompt** for testing a proposed challenge to [Living Systematic Theology](LIVING_SYSTEMATIC_THEOLOGY.md)—or a claim in your **own Christian theology**—by the same *published Revision Resistance standards* applied to LST.
 

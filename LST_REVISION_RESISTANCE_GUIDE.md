@@ -1,11 +1,9 @@
-
 <p align="center">
-  <img src="assets/banners/lstrevisionresistanceguide.svg" alt="Illustrated LST banner for LST Revision Resistance" width="100%">
+  <img src="assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">LST Revision Resistance</h1>
-<p align="center"><em>The strongest biblical case for retention tested before any proposed revision</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>How we test the strongest case for keeping a teaching before revising it</em></p>
 
 ## Purpose
 

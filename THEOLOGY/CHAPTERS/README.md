@@ -1,8 +1,11 @@
-<p><img src="../../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../../assets/library/guide.webp" width="100%" alt="An open Bible beside the library aisle leading to a sunlit olive tree">
+</p>
 
-[Start here](../../README.md#start-here) · [Reading guide](../README.md) · [Challenge](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">Choose a chapter</h1>
+<p align="center"><em>Twenty-three chapters and a conclusion, one subject at a time</em></p>
 
-# Choose a chapter
+<p align="center"><a href="../../README.md#start-here">Start here</a> · <a href="../README.md">Reading guide</a> · <a href="../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 Read any chapter on its own. Use **Next** to keep reading or **Chapters** to come back here.
 

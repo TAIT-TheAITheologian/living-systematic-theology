@@ -1,4 +1,9 @@
-# Issue #35 — Prompt D: Independent Judicial Verification Report (Claude)
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Issue #35 — Prompt D: Independent Judicial Verification Report (Claude)</h1>
+<p align="center"><em><a href="README.md">Case 35</a> · Eternal conscious punishment and the strength of the evidence</em></p>
 
 **Original challenge:** [GitHub Issue #35 — "[LST 2.8 Confidence Challenge] Does eternal conscious punishment warrant promotion to defended synthesis?"](https://github.com/kenkibbey/living-systematic-theology/issues/35)
 **Producer:** Claude (Anthropic), model `claude-opus-5-5` (Claude Opus 5.5).

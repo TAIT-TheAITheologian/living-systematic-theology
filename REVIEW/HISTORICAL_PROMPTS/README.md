@@ -1,10 +1,15 @@
-# Earlier review instructions
+<p align="center">
+  <img src="../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-These copies preserve earlier wording. Some older links and images refer to their original locations. For current instructions, [open the review guide](../README.md#review-instructions).
+<h1 align="center">Earlier review instructions</h1>
+<p align="center"><em>How the review roles were described in earlier rounds</em></p>
+
+These copies preserve earlier wording. For current instructions, [open the review guide](../README.md#review-instructions).
 
 [Read the original case reports](../CASES/README.md) · [Start here](../../README.md#start-here)
 
-## Find a missing page
+## Related reading
 
 - [Original review of issue 33](../CASES/ISSUE-0033/README.md)
 - [Review procedure](../PILOT_RUNBOOK.md)

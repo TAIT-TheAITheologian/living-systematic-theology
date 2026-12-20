@@ -1,4 +1,9 @@
-# Issue #33 — Prompt B: ChatGPT / T.A.I.T. Revision Resistance Examination
+<p align="center">
+  <img src="../../../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
+
+<h1 align="center">Issue #33 — Prompt B: ChatGPT / T.A.I.T. Revision Resistance Examination</h1>
+<p align="center"><em><a href="README.md">Case 33</a> · The scope of LST version 2.7</em></p>
 
 **Original and sole challenge:** [GitHub Issue #33 — LST 2.7 theological coverage](https://github.com/kenkibbey/living-systematic-theology/issues/33)  
 **Examination archive:** [Issue #33 index](README.md)  

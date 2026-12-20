@@ -1,10 +1,9 @@
 <p align="center">
-  <img src="../assets/banners/review-03rolesandworkflow.svg" alt="Illustrated LST banner for 3. Four Examiners and the Final Judge" width="100%">
+  <img src="../assets/library/inquiry.webp" width="100%" alt="A brass balance beside an open Bible and a growing olive branch">
 </p>
 
 <h1 align="center">3. Four examiners and the final judge</h1>
-<p align="center"><em>The challenger’s advocate, LST’s defender, a provisional adjudicator, a verifier and the Berean Judge</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+<p align="center"><em>Who presents each case, checks the evidence and makes the final decision</em></p>
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 

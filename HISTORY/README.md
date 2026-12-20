@@ -1,8 +1,11 @@
-<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
+<p align="center">
+  <img src="../assets/library/archive.webp" width="100%" alt="An open Bible, a journal and a quill beside an olive branch in the library">
+</p>
 
-[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
+<h1 align="center">What changed and why?</h1>
+<p align="center"><em>Trace a teaching from an earlier reading to its present wording</em></p>
 
-# What changed and why?
+<p align="center"><a href="../README.md#start-here">Start here</a> · <a href="../THEOLOGY/CHAPTERS/README.md">Chapters</a> · <a href="../CHALLENGE/01_SUBMIT_A_CHALLENGE.md">Challenge</a></p>
 
 **[Read the short history](CHANGELOG.md)** for the main changes to LST’s teaching.
 

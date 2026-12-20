@@ -1,8 +1,12 @@
-[Previous](23.md) · [Chapters](README.md) · [Start here](../../README.md#start-here)
+<p align="center">
+  <img src="../../assets/library/study.webp" width="100%" alt="An olive sprig marks a page in an open Bible beside a library window">
+</p>
 
-# Conclusion
+<h1 align="center">Conclusion</h1>
+<p align="center"><em>A closing statement of faith and an invitation to test it against Scripture</em></p>
 
-LST 2.9 · [Complete Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md#contents)
+<p align="center"><a href="23.md">Previous</a> · <a href="README.md">Chapters</a> · <a href="../../README.md#start-here">Start here</a><br>
+LST 2.9 · <a href="../../LIVING_SYSTEMATIC_THEOLOGY.md#contents">Complete Systematic</a></p>
 
 Living Systematic Theology exists under the authority of the living God and His written Word. Its purpose is not to construct a theological scheme that becomes too important to question, but to gather the teaching of the whole canon in a form that can be continually examined by that canon. Scripture is not revised when LST changes. LST changes because Scripture has the right to correct it.
 
