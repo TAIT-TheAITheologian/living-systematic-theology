@@ -38,11 +38,11 @@ The central test is whether the Systematic gives readers a responsible account o
 
 I accessed:
 
-- The live Google Drive **LIVING_SYSTEMATIC_THEOLOGY**, Version 2.7: [current governing document](https://docs.google.com/document/d/1AR-m1_wBy1-noauEVj7l4425z7q0UPPET6cmWw-MkJA/edit); also [public GitHub mirror](https://github.com/kenkibbey/living-systematic-theology/blob/main/LIVING_SYSTEMATIC_THEOLOGY.md).
+- The live Google Drive **LIVING_SYSTEMATIC_THEOLOGY**, Version 2.7 at the time of review. [Current public GitHub mirror](https://github.com/kenkibbey/living-systematic-theology/blob/main/LIVING_SYSTEMATIC_THEOLOGY.md).
 - The complete original text of [GitHub Issue #33](https://github.com/kenkibbey/living-systematic-theology/issues/33).
 - The complete text available through Google Drive's extraction of the approximately 86-page [Candidate A synthesis](https://drive.google.com/file/d/1B2yX2iViNg8z2tIKX7wLmpZUux58PpA_/view).
 - Candidate A's [section-to-dossier index](https://docs.google.com/document/d/1VwZp3z3dnq9U2HDQ3aeC1qtH3Wo_I6xcbfiLoaaUbfc/edit) and [research-method/source-limit disclosure](https://docs.google.com/document/d/1caXf_juFwT1WDioBuA4FTiLjVmK037XBcKlvvOKsQUk/edit).
-- The current LST [Revision Record](https://docs.google.com/document/d/1PyGbfnxZCE-vzQLpxQSwpOn5jHTVLcrGhKPAR4C-DDI/edit) and Theological System Tests register.
+- The current LST [Revision Record](../../../LST_REVISION_RECORD.md) and Theological System Tests register.
 - The complete Grok A1–A7 statement as provided by the project owner and as archived in [the Grok report](A_GROK_2026-10-21.md).
 
 The individual detailed Candidate A dossiers associated with A1–A7 have **not** been independently examined. Their particular language studies and internal conclusions therefore remain unverified. Access to the compiled synthesis does not equal verification of the underlying research.
