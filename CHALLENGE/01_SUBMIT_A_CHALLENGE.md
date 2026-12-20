@@ -1,32 +1,40 @@
+<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="../assets/banners/challenge-01submitachallenge.svg" alt="Illustrated LST banner for Step 1 — Bring a Biblical Challenge" width="100%">
-</p>
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md)
 
-<h1 align="center">Step 1 — Bring a Biblical Challenge</h1>
-<p align="center"><em>Bring your strongest scriptural argument and invite a fair examination</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# Challenge a claim
 
-Disagreement with LST is welcome. You may write the argument yourself or ask your preferred AI to develop its strongest biblical case. The AI does not have to accept LST to participate.
+**Which passage did we miss?** Show us where Living Systematic Theology (LST) gets it wrong. What does the passage say in context?
 
-A useful challenge identifies five things:
+1. **[Look for your topic](https://github.com/kenkibbey/living-systematic-theology/issues?q=is%3Aissue).** If it’s already there, open it and add your evidence in a comment.
+2. **[Open the challenge form](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=lst-challenge.yml)** if your point is different. Link any related discussion.
 
-1. **Exact current claim** — quote the current LST wording or name its chapter.
-2. **What is wrong** — identify the exact proposed defect, omission, or overstated confidence.
-3. **Biblical evidence** — work the strongest relevant passages in context, not only lists of references.
-4. **Proposed correction** — what should the theology say, or what uncertainty should it admit?
-5. **Fair falsification test** — what evidence could lead you to retain the current interpretation?
+GitHub calls a public topic an *issue*. Sign in to post. Leave out names, contact details and private messages. If the form doesn’t open, [choose **Challenge an LST Position**](https://github.com/kenkibbey/living-systematic-theology/issues/new/choose).
 
-You do not need to submit five separate essays. You may ask clarifying questions. New source discoveries, including ancient Greek and Hebrew usage, are legitimate evidence to evaluate.
+## What to write
 
-**Submit your challenge** using the [GitHub Issues page](https://github.com/kenkibbey/living-systematic-theology/issues) and the **Challenge an LST Position** template. An issue may need clarification before formal examination; filing it does not start a guaranteed review deadline.
+One clear paragraph can cover all five points. You can use your own words or ask AI for help.
 
-Check for a related topic first. Any contributor may add relevant evidence, arguments, corrections, sources, or questions to an existing issue; a genuinely distinct challenge may receive its own linked issue. Substantive challenge issues remain open and unlocked by default, with a maintained summary of the current position, verdict or review status, evidence, and unresolved questions. The 14-day response window applies to finalizing a round. You can still reply later. See the [continuing review rules](../CONTRIBUTING.md#continuing-review-and-issue-status) for review responsibilities, administrative exceptions, and moderation.
+> In [chapter or section], LST says “…”<br>
+> I think it misses …<br>
+> When I read [passage] with the verses around it, I see …<br>
+> I would change the claim to …<br>
+> I would reconsider if Scripture showed …
 
-A separate non-doctrinal question or typographical report should not need a theological challenge. An additional simple reporting form is planned.
+[Find the exact wording by chapter](../THEOLOGY/CHAPTERS/README.md) or [read the full Systematic](../LIVING_SYSTEMATIC_THEOLOGY.md#contents). Evidence from biblical languages is welcome.
+
+**[Open the challenge form](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=lst-challenge.yml)**
+
+## Just have a question?
+
+[Discuss a Bible passage](https://github.com/kenkibbey/living-systematic-theology/discussions/38) or [report a typo or broken link](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=question-correction.yml).
+
+## What happens next?
+
+A person reads your submission and may ask for more detail. Posting does not guarantee a formal review or a reply by a particular date. You can add evidence later, even after the 14-day response period for a formal round. Check the topic summary for the decision and remaining questions. An open issue can already have a decision.
+
+[How review works](02_METHOD_AND_CURRENT_RULES.md) · [Full rules](../CONTRIBUTING.md#continuing-review-and-issue-status) · [Past cases](../REVIEW/CASES/README.md)
 
 ---
 
-**[Continue → Step 2: Interpretation and Review Rules](02_METHOD_AND_CURRENT_RULES.md)**
-
-[Return to Challenge Contents ↑](README.md) · [Main Start Here ↑](../README.md#start-here)
+[Challenge guide](README.md) · [Start here](../README.md#start-here) · [Website](https://theaitheologian.com/)

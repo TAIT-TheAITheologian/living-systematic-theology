@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="../assets/banners/review-02scriptureinterpretation.svg" alt="Illustrated LST banner for 2. How Scripture Is Interpreted" width="100%">
 </p>
@@ -53,6 +52,6 @@ A controlling text that the interpretation contradicts; a demonstrably erroneous
 
 ---
 
-**[Continue → 3. The four AI roles and workflow](03_ROLES_AND_WORKFLOW.md)**
+**[Continue → 3. Four examiners and the final judge](03_ROLES_AND_WORKFLOW.md)**
 
 [Return to table of contents ↑](README.md)

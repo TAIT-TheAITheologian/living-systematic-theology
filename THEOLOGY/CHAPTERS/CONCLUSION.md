@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="../../assets/banners/theology-chapters-conclusion.svg" alt="Illustrated banner for the LST Conclusion " width="100%">
-</p>
+[Previous](23.md) · [Chapters](README.md) · [Start here](../../README.md#start-here)
 
-<h2 align="center">Conclusion</h2>
-<p align="center"><em>LST 2.9 · <a href="../../LIVING_SYSTEMATIC_THEOLOGY.md">Complete authoritative Systematic</a></em></p>
-<p align="center">✦ Scripture governs · Every claim remains testable ✦</p>
+# Conclusion
+
+LST 2.9 · [Complete Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md#contents)
 
 Living Systematic Theology exists under the authority of the living God and His written Word. Its purpose is not to construct a theological scheme that becomes too important to question, but to gather the teaching of the whole canon in a form that can be continually examined by that canon. Scripture is not revised when LST changes. LST changes because Scripture has the right to correct it.
 
@@ -32,8 +30,4 @@ Soli Deo Gloria.
 
 ---
 
-**[← Return to Read the Theology — Start Here](../README.md)**
-
-**[Reading complete → How to Challenge LST](../../CHALLENGE/README.md)**
-
-[Chapter Contents ↑](README.md) · [Theology Contents ↑](../README.md) · [Main Start Here ↑](../../README.md#start-here)
+[Previous](23.md) · [Chapters](README.md) · [Challenge a claim](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Start here](../../README.md#start-here)

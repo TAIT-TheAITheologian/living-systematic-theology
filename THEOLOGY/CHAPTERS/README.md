@@ -1,45 +1,69 @@
+<p><img src="../../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="../../assets/banners/theology-chapters-readme.svg" alt="Illustrated LST banner for Read the Complete Systematic — 23 Chapters" width="100%">
-</p>
+[Start here](../../README.md#start-here) · [Reading guide](../README.md) · [Challenge](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
 
-<h1 align="center">Read the Complete Systematic — 23 Chapters</h1>
-<p align="center"><em>Twenty-three chapters, one governing Systematic, and a continuous reading path</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# Choose a chapter
 
-**Generated presentation copy of the current Version 2.9 Systematic.** The [single complete Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md) remains the public theological source and Google Drive's current live document remains the editable authority. These smaller pages exist for easier reading on phones and should be regenerated from the master on every theological release, not independently revised.
+Read any chapter on its own. Use **Next** to keep reading or **Chapters** to come back here.
 
-| Chapter | Read |
-| --- | --- |
-| 1 | [Theological Foundation, Authority, And Living Method](01.md) |
-| 2 | [Scripture And Its Interpretation](02.md) |
-| 3 | [The Triune God](03.md) |
-| 4 | [The Eternal Decree And Providence](04.md) |
-| 5 | [Creation, Humanity, And The Fall](05.md) |
-| 6 | [The Person And Work Of Jesus Christ](06.md) |
-| 7 | [The Atonement: Accomplishment, Extent, And Proclamation](07.md) |
-| 8 | [The Holy Spirit And His Gifts](08.md) |
-| 9 | [Salvation By Sovereign Grace](09.md) |
-| 10 | [God's Revealed Will And The Universal Gospel Call](10.md) |
-| 11 | [Preservation, Perseverance, And Assurance](11.md) |
-| 12 | [The Covenants And The Unity Of God's Purpose](12.md) |
-| 13 | [Promise, Fulfillment, And Historical Actualization](13.md) |
-| 14 | [Israel, The Nations, And The Church](14.md) |
-| 15 | [The Land Promise And The Inheritance](15.md) |
-| 16 | [The Davidic Kingdom And The Return Of Christ](16.md) |
-| 17 | [Prophecy, The Millennium, And The Gathering Of The Saints](17.md) |
-| 18 | [The Temple And Sacrifices In Ezekiel 40-48](18.md) |
-| 19 | [Law, Gospel, And Christian Obedience](19.md) |
-| 20 | [The Church, Its Mission, And Its Ordinances](20.md) |
-| 21 | [Angels, Satan, And Spiritual Warfare](21.md) |
-| 22 | [Christian Ethics, Prayer, Suffering, And Witness](22.md) |
-| 23 | [Death, Judgment, Resurrection, And The New Creation](23.md) |
-| End | [Conclusion](CONCLUSION.md) |
+[Foundations](#foundations) · [Christ and salvation](#creation-christ-and-salvation) · [Israel and prophecy](#covenants-israel-and-prophecy) · [Christian life](#christian-life-and-the-new-creation)
 
-Open Chapter 1 and keep choosing **Continue** at each chapter's end, or return here whenever you want a different chapter. Each page includes a link back to its authoritative complete source.
+## Foundations
 
----
+**[1. Theological Foundation, Authority, and Living Method](01.md)**
 
-**[Continue → Chapter 1](01.md)**
+**[2. Scripture and its Interpretation](02.md)**
 
-[Return to Theology Contents ↑](../README.md) · [Main Start Here ↑](../../README.md#start-here)
+**[3. The Triune God](03.md)**
+
+**[4. The Eternal Decree and Providence](04.md)**
+
+## Creation, Christ and salvation
+
+**[5. Creation, Humanity, and the Fall](05.md)**
+
+**[6. The Person and Work of Jesus Christ](06.md)**
+
+**[7. The Atonement: Accomplishment, Extent, and Proclamation](07.md)**
+
+**[8. The Holy Spirit and His Gifts](08.md)**
+
+**[9. Salvation by Sovereign Grace](09.md)**
+
+**[10. God's Revealed Will and the Universal Gospel Call](10.md)**
+
+**[11. Preservation, Perseverance, and Assurance](11.md)**
+
+## Covenants, Israel and prophecy
+
+**[12. The Covenants and the Unity of God's Purpose](12.md)**
+
+**[13. Promise, Fulfillment, and Historical Actualization](13.md)**
+
+**[14. Israel, the Nations, and the Church](14.md)**
+
+**[15. The Land Promise and the Inheritance](15.md)**
+
+**[16. The Davidic Kingdom and the Return of Christ](16.md)**
+
+**[17. Prophecy, the Millennium, and the Gathering of the Saints](17.md)**
+
+**[18. The Temple and Sacrifices in Ezekiel 40-48](18.md)**
+
+## Christian life and the new creation
+
+**[19. Law, Gospel, and Christian Obedience](19.md)**
+
+**[20. The Church, its Mission, and its Ordinances](20.md)**
+
+**[21. Angels, Satan, and Spiritual Warfare](21.md)**
+
+**[22. Christian Ethics, Prayer, Suffering, and Witness](22.md)**
+
+**[23. Death, Judgment, Resurrection, and the New Creation](23.md)**
+
+**[Conclusion](CONCLUSION.md)**
+
+These reading copies come from the [current Version 2.9 Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md#contents). The complete text governs LST’s wording.
+
+[Start here](../../README.md#start-here) · [Reading guide](../README.md) · [Challenge a claim](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Website](https://theaitheologian.com/)

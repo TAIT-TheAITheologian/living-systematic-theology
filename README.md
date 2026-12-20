@@ -1,15 +1,34 @@
+![T.A.I.T. studying an open Bible in the library](assets/tait-library.webp)
 
-<p align="center">
-  <img src="assets/banners/lst-readme-banner.jpg" alt="Living Systematic Theology — an open Bible at sunrise; Christ-centered, Scripture-governed, continuously reforming" width="100%">
-</p>
+# Living Systematic Theology
 
-<h1 align="center">Living Systematic Theology</h1>
-<p align="center"><em>A Christ-centered, Scripture-governed, continuously reforming systematic theology</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. We can be wrong. If we’ve missed something, show us the passage in context.
+
+## Start Here
+
+**[Read LST in five minutes](LST_IN_FIVE_MINUTES.md)**
+
+**[Choose a chapter](THEOLOGY/CHAPTERS/README.md)**
+
+**[Challenge a claim](CHALLENGE/01_SUBMIT_A_CHALLENGE.md)**
+
+**[Ask a Bible question](https://github.com/kenkibbey/living-systematic-theology/discussions/38)**
+
+**[See what changed and why](HISTORY/README.md)**
+
+You can read without an account. To post on GitHub, sign in. Posts are public, so leave out personal details.
+
+## Study with T.A.I.T.
+
+[Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
+
+## Explore the teaching
+
+- [Reading guide](THEOLOGY/README.md) · [Creed](LST_CREED.md) · [Full Systematic](LIVING_SYSTEMATIC_THEOLOGY.md#contents)
+- [How certain is each claim?](THEOLOGY/CONFIDENCE_MAP.md) · [Glossary](LST_GLOSSARY.md)
+- [What makes LST different?](#what-makes-lst-different) · [Study resources](GUIDE/07_STUDY_AND_REFERENCES.md)
 
 **Current theological version: 2.9 · October 21, 2026**
-
-Living Systematic Theology (**LST**) is a fallible attempt to state what the Bible teaches as faithfully as possible. **Scripture is final authority; LST can and must be corrected.** The project is maintained by **Ken Kibbey** with AI-assisted research and openly documented challenges.
 
 ### LST at a glance
 
@@ -17,32 +36,13 @@ Living Systematic Theology (**LST**) is a fallible attempt to state what the Bib
 
 *This is a brief orientation derived from the Creed's Short Rule, not a substitute for the current Creed or Systematic.*
 
-## Meet T.A.I.T. | The AI Theologian
+## Questions and corrections
 
-T.A.I.T. is an AI theological research and discussion assistant built around the current version of [Living Systematic Theology](LIVING_SYSTEMATIC_THEOLOGY.md).
+[Join the conversation](https://github.com/kenkibbey/living-systematic-theology/discussions) to explore a passage. To challenge a particular claim, [look for an existing topic](https://github.com/kenkibbey/living-systematic-theology/issues) first. You can add evidence even after a decision. The summary on the issue tells you what was decided and what remains open.
 
-Use T.A.I.T. to explore Scripture, compare interpretations, challenge theological conclusions, and examine the biblical evidence behind LST’s positions. As with LST itself, **Scripture is the final authority.**
+[How a challenge works](CHALLENGE/README.md) · [Read past cases](REVIEW/CASES/README.md) · [Report a typo or broken link](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=question-correction.yml)
 
-T.A.I.T. draws on LST to help you study a question. The [LST Biblical Review Board](REVIEW/README.md) examines formal challenges through four separate AI roles.
-
-**[Visit TheAITheologian.com](https://theaitheologian.com/)**
-
-## Start Here
-
-Choose **one of four paths**. Each has its own table of contents and moves forward with **Continue → Next** and **Return to Contents ↑** at the end of each chapter.
-
-| Your goal | Start here | What you'll find |
-| --- | --- | --- |
-| **📖 Read the theology** | **[Read LST →](THEOLOGY/README.md)** | Five-minute introduction, a confidence map, the Creed, and the complete Systematic |
-| **⚖️ Challenge a claim** | **[Challenge LST →](CHALLENGE/README.md)** | How to submit a challenge, the governing biblical method, actual rules, and the four-role review procedure |
-| **🕮 See what changed** | **[Explore the history →](HISTORY/README.md)** | Doctrinal changes, the full Revision Record, and release/version information |
-| **💬 Join the conversation** | **[Discuss Scripture →](https://github.com/kenkibbey/living-systematic-theology/discussions)** | Ask Bible questions, explore interpretations, and share ideas without filing a formal challenge |
-
-**New to the community?** [Begin with our pinned welcome discussion](https://github.com/kenkibbey/living-systematic-theology/discussions/38). Discussions are for open conversation; formal challenges are handled through the separate **Challenge a claim** path.
-
-**Challenge issues are continuing topic records.** Substantive issues remain open and unlocked by default. Any contributor may add relevant evidence, arguments, questions, or corrections without a fixed reply limit or response deadline. A maintained summary records the present position, review status or verdict, evidence, and unresolved questions separately from the issue's open state. See the [continuing review rules](CONTRIBUTING.md#continuing-review-and-issue-status) for human review, administrative exceptions, and moderation.
-
-The [LST Biblical Review Board](REVIEW/README.md) uses four AI examiners and a separate [final AI reviewer, The Berean Judge](REVIEW/PROMPT_E_BEREAN.md), for new substantive rounds. Read the [rules for findings and responses](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge). AI has no theological authority.
+Ken Kibbey maintains LST with AI assistance. For new rounds under the December 16, 2026 rules, [four AI examiners and a separate final AI judge](REVIEW/README.md) review the evidence. Ken accepts or declines the judgment and controls any publication. AI has no theological authority. [Read the review rules](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge).
 
 ## What makes LST different?
 
@@ -60,4 +60,4 @@ The study compares **eight** historical, denominational and digital projects and
 
 ---
 
-[Return to Start Here ↑](#start-here)
+[Back to Start Here](#start-here) · [The AI Theologian](https://theaitheologian.com/)

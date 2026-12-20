@@ -33,21 +33,21 @@ for (let i = 0; i < headings.length; i++) {
   const n = Number(m[1]), title = titleCase(m[2]).replace(/ (And|Of|The|In|For|To|By)\b/g, v => v.toLowerCase());
   const next = n === 23 ? "CONCLUSION.md" : `${String(n + 1).padStart(2, "0")}.md`;
   const label = n === 23 ? "Conclusion" : `Chapter ${n + 1}`;
-  const page = `<p align="center">
-  <img src="../../assets/banners/theology-chapters-${String(n).padStart(2, "0")}.svg" alt="Illustrated banner for Chapter ${n} " width="100%">
-</p>
+  const back = n === 1 ? "[Reading guide](../README.md)" : `[Previous](${String(n-1).padStart(2, "0")}.md)`;
+  const navigation = `${back} · [Chapters](README.md) · [Next](${next})`;
+  const page = `${navigation}
 
-<h2 align="center">${title}</h2>
-<p align="center"><em>Chapter ${n} · LST ${version} · <a href="../../LIVING_SYSTEMATIC_THEOLOGY.md">Complete authoritative Systematic</a></em></p>
-<p align="center">✦ Scripture governs · Every claim remains testable ✦</p>
+# ${title}
+
+Chapter ${n} · LST ${version} · [Complete Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md#contents)
 
 ${body}
 
 ---
 
-**[Continue → ${label}](${next})**
+**[Next → ${label}](${next})**
 
-[Chapter Contents ↑](README.md) · [Theology Contents ↑](../README.md) · [Main Start Here ↑](../../README.md#start-here)
+${back} · [Chapters](README.md) · [Challenge a claim](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Start here](../../README.md#start-here)
 `;
   write(`${String(n).padStart(2, "0")}.md`, page);
 }
@@ -55,27 +55,22 @@ const start = src.indexOf("## CONCLUSION");
 const stop = src.indexOf("Soli Deo Gloria.", start) + "Soli Deo Gloria.".length;
 if (start < 0 || stop <= start) throw Error("Cannot find conclusion");
 const conclusion = src.slice(start + "## CONCLUSION".length, stop).trim().split(/\n+/).join("\n\n");
-const conclusionPage = `<p align="center">
-  <img src="../../assets/banners/theology-chapters-conclusion.svg" alt="Illustrated banner for the LST Conclusion " width="100%">
-</p>
+const conclusionPage = `[Previous](23.md) · [Chapters](README.md) · [Start here](../../README.md#start-here)
 
-<h2 align="center">Conclusion</h2>
-<p align="center"><em>LST ${version} · <a href="../../LIVING_SYSTEMATIC_THEOLOGY.md">Complete authoritative Systematic</a></em></p>
-<p align="center">✦ Scripture governs · Every claim remains testable ✦</p>
+# Conclusion
+
+LST ${version} · [Complete Systematic](../../LIVING_SYSTEMATIC_THEOLOGY.md#contents)
 
 ${conclusion}
 
 ---
 
-**[← Return to Read the Theology — Start Here](../README.md)**
-
-**[Reading complete → How to Challenge LST](../../CHALLENGE/README.md)**
-
-[Chapter Contents ↑](README.md) · [Theology Contents ↑](../README.md) · [Main Start Here ↑](../../README.md#start-here)
+[Previous](23.md) · [Chapters](README.md) · [Challenge a claim](../../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Start here](../../README.md#start-here)
 `;
 write("CONCLUSION.md", conclusionPage);
 if (check) {
   const expectations = [
+    ["README.md", `Current theological version: ${version}`],
     ["THEOLOGY/CONFIDENCE_MAP.md", `Current Systematic: Version ${version}`],
     ["THEOLOGY/CHAPTERS/README.md", `current Version ${version} Systematic`],
     ["HISTORY/README.md", `index reflects Version **${version}**`],

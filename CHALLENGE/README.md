@@ -1,30 +1,21 @@
+<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="../assets/banners/challenge-readme.svg" alt="Illustrated LST banner for Challenge LST — Start Here" width="100%">
-</p>
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
 
-<h1 align="center">Challenge LST — Start Here</h1>
-<p align="center"><em>Questions and honest biblical disagreement are welcome</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# How to challenge LST
 
-Everyone may challenge LST without being a theologian or using AI. Scripture, not the number of comments or the popularity of a viewpoint, supplies the evidence.
+You can challenge a claim without a theology degree or an AI tool. Start with one passage and the claim you think it corrects.
 
-Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Any contributor may add relevant arguments, evidence, corrections, sources, or questions without a fixed reply limit or response deadline. The maintained position and review summary is separate from GitHub open/closed state. Human review, Revision Resistance, and owner approval for substantive changes apply; no immediate response is guaranteed. See the [continuing review rules](../CONTRIBUTING.md#continuing-review-and-issue-status), including administrative exceptions and moderation.
+1. **[Bring your challenge](01_SUBMIT_A_CHALLENGE.md)** — find a topic or open the form.
+2. [How we read Scripture](02_METHOD_AND_CURRENT_RULES.md) — see how we test a proposed correction.
+3. [Who reviews it?](../REVIEW/README.md) — see the roles of the four examiners and the separate final AI judge.
 
-**Not ready to file a formal challenge?** You're welcome to join the [Bible Questions & Discussion! welcome thread](https://github.com/kenkibbey/living-systematic-theology/discussions/38) or explore [all community Discussions](https://github.com/kenkibbey/living-systematic-theology/discussions). Questions, explorations, and disagreement can happen there without entering the formal adjudication queue. If discussion develops into a specific testable objection, use the challenge steps below to submit an Issue.
+[Read past cases](../REVIEW/CASES/README.md) · [Ask a Bible question](https://github.com/kenkibbey/living-systematic-theology/discussions/38)
 
-## Table of contents
+## Can I still reply?
 
-| Step | Reading | Purpose |
-| --- | --- | --- |
-| 1 | [Bring a Biblical Challenge](01_SUBMIT_A_CHALLENGE.md) | What a useful challenge contains and how to submit |
-| 2 | [Interpretation and Review Rules](02_METHOD_AND_CURRENT_RULES.md) | Current biblical interpretive method, Revision Resistance, responses and publication safeguards |
-| 3 | [Four examiners and a final judge](../REVIEW/README.md) | How to inspect the four reports, respond and review Berean’s decision |
+Yes. Substantive topics normally stay open and unlocked. Add new evidence to the same topic, even after a decision. The topic summary records the current position, review status, evidence and open questions.
 
-See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
+A human reviews contributions. Any change to doctrine requires a careful test of the strongest case for keeping the existing wording and Ken’s approval. There is no guaranteed response time. [Read the full rules and exceptions](../CONTRIBUTING.md#continuing-review-and-issue-status).
 
----
-
-**[Continue → Step 1: Bring a Biblical Challenge](01_SUBMIT_A_CHALLENGE.md)**
-
-[Return to Main Start Here ↑](../README.md#start-here)
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge a claim](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Website](https://theaitheologian.com/)

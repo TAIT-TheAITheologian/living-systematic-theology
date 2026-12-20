@@ -1,26 +1,15 @@
+<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="../assets/banners/history-readme.svg" alt="Illustrated LST banner for See What Changed — Start Here" width="100%">
-</p>
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
 
-<h1 align="center">See What Changed — Start Here</h1>
-<p align="center"><em>Explore where LST has changed and the reasons behind each correction</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# What changed and why?
 
-LST is a living theology because **its formulations may be corrected by Scripture**, not because Scripture changes. This reading path distinguishes theological releases, their reasons, and ordinary repository maintenance.
+**[Read the short history](CHANGELOG.md)** for the main changes to LST’s teaching.
 
-## Table of contents
+[Read the full Revision Record](../LST_REVISION_RECORD.md) for dates, biblical reasons and earlier wording. Some older entries also record changes to the review process.
 
-| Step | Reading | What you'll find |
-| --- | --- | --- |
-| 1 | [Doctrinal Change Overview](CHANGELOG.md) | An understandable summary of important versions |
-| 2 | [Complete Revision Record](../LST_REVISION_RECORD.md) | The full dated history and detailed biblical reasons |
-| 3 | [Operational Changes](OPERATIONS_LOG.md) | Public information about navigation and process administration |
+[See project updates](OPERATIONS_LOG.md) for other changes to the site and how the project runs.
 
-The **current theological version** is stated inside the [Systematic](../LIVING_SYSTEMATIC_THEOLOGY.md); this index reflects Version **2.9** as checked on October 22, 2026. The revision and operations records are historical, not separate doctrinal authorities. Superseded editable Drive governing states remain archived rather than overwritten.
+This index reflects Version **2.9**. Older entries describe what LST said at the time. For current teaching, [choose a chapter](../THEOLOGY/CHAPTERS/README.md) or [read the complete Systematic](../LIVING_SYSTEMATIC_THEOLOGY.md#contents).
 
----
-
-**[Continue → Step 1: Doctrinal Change Overview](CHANGELOG.md)**
-
-[Return to Main Start Here ↑](../README.md#start-here)
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge a claim](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md) · [Website](https://theaitheologian.com/)

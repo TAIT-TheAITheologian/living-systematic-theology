@@ -3,33 +3,36 @@ layout: home
 title: Living Systematic Theology
 ---
 
-<p align="center">
-  <img src="assets/banners/index.svg" alt="Illustrated LST banner for Living Systematic Theology" width="100%">
-</p>
+![T.A.I.T. studying an open Bible in the library](assets/tait-library.webp)
 
-<h1 align="center">Living Systematic Theology</h1>
-<p align="center"><em>A Christ-centered, Scripture-governed, continuously reforming systematic theology</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# Living Systematic Theology
 
-**Current version: 2.9 — October 21, 2026**
+**Scripture has the final word.** Living Systematic Theology (LST) explains what we believe the Bible teaches. We can be wrong. If we’ve missed something, show us the passage in context.
 
-LST is a fallible attempt to state Scripture's theology faithfully. The Bible is final authority; LST can be corrected. The project is maintained by Ken Kibbey with AI-assisted research and public biblical challenges.
+## Start Here
 
-> We confess the Triune God, Jesus Christ the eternal Son, His finished saving work, salvation by sovereign grace, resurrection, judgment and the new creation. What Scripture does not establish with certainty must not be presented as though it does.
+**[Read LST in five minutes](LST_IN_FIVE_MINUTES.md)**
 
-## Choose a path
+**[Choose a chapter](THEOLOGY/CHAPTERS/README.md)**
 
-| Your goal | Start here |
-| --- | --- |
-| 📖 Read the Theology | [Read LST](THEOLOGY/README.md) |
-| ⚖️ Challenge a Claim | [Formal biblical challenge process](CHALLENGE/README.md) |
-| 🕮 See What Changed | [Revision and Release History](HISTORY/README.md) |
-| 💬 Join the Conversation | [Browse GitHub Discussions](https://github.com/kenkibbey/living-systematic-theology/discussions) |
+**[Challenge a claim](CHALLENGE/01_SUBMIT_A_CHALLENGE.md)**
 
-**New here?** [Welcome to Bible Questions & Discussion!](https://github.com/kenkibbey/living-systematic-theology/discussions/38) — ask questions, discuss interpretations, and share insights. Discussions are for conversation; formal doctrinal challenges follow the Issues process.
+**[Ask a Bible question](https://github.com/kenkibbey/living-systematic-theology/discussions/38)**
 
-Substantive challenge issues remain **open and unlocked by default** as continuing topic records. Anyone may add relevant evidence, arguments, or corrections without a fixed reply limit or response deadline. A maintained summary records the present position, review status, evidence, and unresolved questions separately from the issue's open state. [Read the continuing review rules](CONTRIBUTING.md#continuing-review-and-issue-status).
+**[See what changed and why](HISTORY/README.md)**
 
-The [LST Biblical Review Board](REVIEW/README.md) uses four separately instructed AI roles for substantive challenges. Read the [rules for findings and responses](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge). AI has no theological authority.
+You can read without an account. To post on GitHub, sign in. Posts are public, so leave out personal details.
 
-**[Full GitHub repository](https://github.com/kenkibbey/living-systematic-theology)** · **[License](LICENSE)** · **[Discussions](https://github.com/kenkibbey/living-systematic-theology/discussions)** · **[Formal issues](https://github.com/kenkibbey/living-systematic-theology/issues)**
+## Study with T.A.I.T.
+
+[Open T.A.I.T. in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f) or [visit The AI Theologian](https://theaitheologian.com/). Ask a question, compare readings and check each answer against Scripture. A chat does not file a public challenge.
+
+## Explore the teaching
+
+- [Reading guide](THEOLOGY/README.md) · [Creed](LST_CREED.md) · [Full Systematic](LIVING_SYSTEMATIC_THEOLOGY.md#contents)
+- [How certain is each claim?](THEOLOGY/CONFIDENCE_MAP.md) · [Glossary](LST_GLOSSARY.md)
+- [What makes LST different?](README.md#what-makes-lst-different) · [Study resources](GUIDE/07_STUDY_AND_REFERENCES.md)
+
+**Current version: 2.9 · October 21, 2026**
+
+[All reading options](https://github.com/kenkibbey/living-systematic-theology/blob/main/README.md#start-here) · [Review process](REVIEW/README.md) · [License](LICENSE)

@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="../assets/banners/guide-05howtochallenge.svg" alt="Illustrated LST banner for Step 5 — How to Challenge LST" width="100%">
 </p>
@@ -19,6 +18,8 @@ You can submit one clear argument rather than five essays. The public challenge 
 
 You may use your preferred AI to prepare your strongest argument, or write it entirely yourself. Participation does not require AI-generated text or agreement with LST. AI cannot block submission just because it disagrees.
 
+[Find your topic or open the challenge form](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md). GitHub posts are public. Leave out personal details.
+
 ## What happens after submission?
 
 A submitted GitHub Issue may need clarification or may wait for review. Submission alone does **not** start a guaranteed review clock. Under the **currently adopted** process, the reviewer examines the strongest contextual biblical evidence for both keeping and correcting the current doctrine and publishes a reasoned result. The status may be **sustained, partially sustained, not sustained, or unresolved**.
@@ -31,10 +32,10 @@ The [continuing review rules](../CONTRIBUTING.md#continuing-review-and-issue-sta
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
-When you finish the reading guide, **Step 7 provides direct links** to the GitHub Issues page, challenge instructions, optional public AI auditor, verdict template, and the other official documents. The public record should make it possible to understand a judgment without trusting hidden conversations. Private Facebook discussions and Thread Ledgers are not published as substitutes for independently cited biblical evidence.
+When you finish the reading guide, **[Step 7](07_STUDY_AND_REFERENCES.md) provides direct links** to the GitHub Issues page, challenge instructions, optional public AI auditor, verdict template, and the other official documents. The public record should make it possible to understand a judgment without trusting hidden conversations. Private Facebook discussions and Thread Ledgers are not published as substitutes for independently cited biblical evidence.
 
 ---
 
-**[Continue → Step 6: Four-role review, Including All Prompts](../REVIEW/README.md)**
+**[Continue → Step 6: Four examiners, the final judge and all five prompts](../REVIEW/README.md)**
 
 [Return to Start Here / Table of Contents ↑](../README.md#start-here)

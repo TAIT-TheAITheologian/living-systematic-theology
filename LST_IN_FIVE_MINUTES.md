@@ -1,11 +1,8 @@
+<p><img src="assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="assets/banners/lstinfiveminutes.svg" alt="Illustrated LST banner for Living Systematic Theology in Five Minutes" width="100%">
-</p>
+[Start here](README.md#start-here) · [Chapters](THEOLOGY/CHAPTERS/README.md) · [Challenge](CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
 
-<h1 align="center">Living Systematic Theology in Five Minutes</h1>
-<p align="center"><em>A short introduction for readers who are new to LST</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# LST in five minutes
 
 **The short version:** Living Systematic Theology (LST) is a Christian theology that is meant to be corrected whenever Scripture requires it. The Bible is the authority; LST is a human attempt to understand it faithfully.
 
@@ -49,7 +46,7 @@ These are guides to the **strength of the evidence**, not a ranking of which pas
 **Start small.** You do not need to read the entire Systematic before asking a question.
 
 1. Read the [Creed](LST_CREED.md) for an overview.
-2. Choose one subject in the [Systematic's chapter contents](LIVING_SYSTEMATIC_THEOLOGY.md#contents).
+2. Choose one subject in the [chapter list](THEOLOGY/CHAPTERS/README.md).
 3. Check the passages, qualifications, and counterarguments for the particular claim.
 4. If familiar denominational labels help you get oriented, use the [Theological Labels Guide](LST_THEOLOGICAL_LABELS_GUIDE.md)—but remember that labels do not decide LST's conclusions.
 
@@ -57,7 +54,7 @@ These are guides to the **strength of the evidence**, not a ranking of which pas
 
 **You are invited to challenge it.** You do not have to agree with LST or be a professional theologian.
 
-Identify the position, explain what you think Scripture establishes instead, and show the biblical evidence. LST asks challengers to explain what evidence might change their minds, too. The [short challenge instructions in Step 5](GUIDE/05_HOW_TO_CHALLENGE.md) show the five requested elements; [CONTRIBUTING](CONTRIBUTING.md#how-to-challenge-lst) explains the full public process.
+Identify the position, explain what you think Scripture establishes instead, and show the biblical evidence. LST asks challengers to explain what evidence might change their minds, too. The [challenge guide and form](CHALLENGE/01_SUBMIT_A_CHALLENGE.md) show the five requested elements; [the review rules](CONTRIBUTING.md#how-to-challenge-lst) explains the full public process.
 
 You may also try the [optional official AI Auditor Prompt](LST_OFFICIAL_AI_AUDITOR_PROMPT.md) before submitting, but an AI verdict cannot prevent you from challenging LST. You need a GitHub account to open an issue.
 

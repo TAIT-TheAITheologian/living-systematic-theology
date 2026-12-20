@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="../assets/banners/review-04verdictsandaccountability.svg" alt="Illustrated LST banner for 4. Verdicts, Corrections, and Public Accountability" width="100%">
 </p>
@@ -41,7 +40,7 @@ An AI recommendation is not a completed file change. If approved, a governing ch
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
-The following four chapters are the **full reusable task prompts**. Each is public so challengers can reproduce and criticize it. In actual runs, pin the prompt version and record all further material instructions and input limitations.
+[Read the five public role prompts](README.md#review-instructions), including [the Berean Judge](PROMPT_E_BEREAN.md) for new rounds. Each is public so challengers can reproduce and criticize it. In actual runs, pin the prompt version and record all further material instructions and input limitations.
 
 ---
 

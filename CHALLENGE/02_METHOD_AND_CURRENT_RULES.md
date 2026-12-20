@@ -1,11 +1,8 @@
+<p><img src="../assets/tait-portrait.jpg" alt="" width="32" height="32" align="middle"> <a href="https://theaitheologian.com/"><strong>T.A.I.T. | The AI Theologian</strong></a></p>
 
-<p align="center">
-  <img src="../assets/banners/challenge-02methodandcurrentrules.svg" alt="Illustrated LST banner for Step 2 — Interpretation and Current Challenge Rules" width="100%">
-</p>
+[Start here](../README.md#start-here) · [Chapters](../THEOLOGY/CHAPTERS/README.md) · [Challenge](../CHALLENGE/01_SUBMIT_A_CHALLENGE.md)
 
-<h1 align="center">Step 2 — Interpretation and Current Challenge Rules</h1>
-<p align="center"><em>The text in context comes first; both sides face the same standard</em></p>
-<p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
+# How we test a challenge
 
 This is the public explanation of LST's **current** approach. The current Systematic governs theology, and [CONTRIBUTING](../CONTRIBUTING.md) contains the **binding public challenge and continuing review rules**.
 
@@ -48,6 +45,6 @@ See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-h
 
 ---
 
-**[Continue → Four-role review](../REVIEW/README.md)**
+**[Continue → Four examiners and the final judge](../REVIEW/README.md)**
 
 [Return to Challenge Contents ↑](README.md) · [Main Start Here ↑](../README.md#start-here)

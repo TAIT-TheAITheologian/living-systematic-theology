@@ -1,23 +1,46 @@
-
 <p align="center">
   <img src="../assets/banners/review-03rolesandworkflow.svg" alt="Illustrated LST banner for 3. Four Examiners and the Final Judge" width="100%">
 </p>
 
-<h1 align="center">3. Four AI Roles and the Review Workflow</h1>
-<p align="center"><em>The challenger’s advocate, LST’s defender, an independent adjudicator, and a verifier</em></p>
+<h1 align="center">3. Four examiners and the final judge</h1>
+<p align="center"><em>The challenger’s advocate, LST’s defender, a provisional adjudicator, a verifier and the Berean Judge</em></p>
 <p align="center">✦ <strong>Scripture governs</strong> · Evidence matters · Every claim remains testable ✦</p>
 
 See the [Board procedure](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge) for verification, dissent, the 14-day response window and new rounds. Later replies remain welcome.
 
 ## What each role actually does
 
-| Role | AI assignment | Assignment | May it decide the final verdict? |
-| --- | --- | --- | --- |
-| A: **Challenger's advocate** | User's choice | Present the submitter's original argument in its **strongest fair biblical form against LST**; clearly distinguish the person's claims from additional AI-developed support; acknowledge irreparable weaknesses | No |
-| B: LST defender | User's choice | Defend the current wording with the strongest *positive* biblical case; answer every material objection; acknowledge whatever fails | No |
-| C: Independent adjudicator | User's choice | Compare the strongest cases under the same interpretive standards, including direct biblical evidence, unresolved problems, and actual doctrinal confidence | Makes a **reasoned proposed finding**, subject to verification |
-| D: Independent verifier | User's choice | Independently recheck controlling texts, sources, both sides' omissions, bias, and whether C's finding follows; flag reasons for reconsideration | No automatic rubber stamp or invisible veto |
-| E: [Berean](PROMPT_E_BEREAN.md) | Separate AI judge | Recheck sources, review A–D and human responses, explain each decision | Final AI judgment. Ken accepts or declines it |
+You may choose the AI for each of the first four roles. Use separate sessions. The fifth role applies to new rounds under the [December 16, 2026 amendment](../CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge).
+
+### A: Challenger's advocate
+
+Present the submitter's original argument in its **strongest fair biblical form against LST**. Clearly distinguish the person's claims from additional AI-developed support. Acknowledge irreparable weaknesses.
+
+This role does not decide the verdict.
+
+### B: LST defender
+
+Defend the current wording with the strongest *positive* biblical case. Answer every material objection. Acknowledge whatever fails.
+
+This role does not decide the verdict.
+
+### C: Independent adjudicator
+
+Compare the strongest cases under the same interpretive standards, including direct biblical evidence, unresolved problems, and actual doctrinal confidence.
+
+This role proposes a finding and gives reasons. The verifier checks it.
+
+### D: Independent verifier
+
+Independently recheck controlling texts, sources, both sides' omissions, bias, and whether C's finding follows. Flag reasons for reconsideration.
+
+Explain any disagreement openly. The verifier cannot quietly overrule the proposed finding.
+
+### E: [Berean](PROMPT_E_BEREAN.md)
+
+Recheck sources, review A–D and human responses, explain each decision.
+
+Berean gives the final AI judgment. Ken accepts or declines it.
 
 **The challenger remains a person with a voice.** They may use any AI, or none. **Prompt A is assigned to advocate for the *challenge*, not argue against the challenger.** The assigned AI must preserve the submitter's own claims and make any AI-added biblical arguments clearly attributable to that AI. Its role does not make it the submitter's authorized personal representative and is not a substitute for the challenger's own words. The original challenge and subsequent rebuttals are included in the judge's case packet, not rewritten by the defender as the only record.
 
