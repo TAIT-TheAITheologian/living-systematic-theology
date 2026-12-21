@@ -17,6 +17,8 @@ Present the submitter's original argument in its **strongest fair biblical form 
 
 This role does not decide the verdict.
 
+**[Challenger’s Approval Stage](../CONTRIBUTING.md#challengers-approval-stage)** — Before B begins, the human challenger can approve, correct, expand or reject A’s draft. Allow 14 calendar days from confirmed receipt. Silence or rejection keeps the case paused. Every changed argument needs fresh approval. AI-only cases skip this step and record why.
+
 ### B: LST defender
 
 Defend the current wording with the strongest *positive* biblical case. Answer every material objection. Acknowledge whatever fails.
@@ -74,7 +76,8 @@ ChatGPT (Codex) serves as the nonvoting Board administrator. It gives each exami
 
 1. The issue is filed publicly; the challenger may use an AI to argue as strongly as desired.
 2. Confirm exact challenged wording, its confidence, decisive passages, and whether a clarification is needed; do not call intake a doctrinal verdict.
-3. **The challenger's advocate** develops the best defensible form of the submitter's actual case **against LST**, with contextual biblical evidence and transparent attribution, **not** a volume-based quota. The complete public report goes into a **version-controlled Markdown file** under `REVIEW/CASES/ISSUE-XXXX/`; a short **first substantive AI review comment** with the verified full-report link goes on the original issue when feasible. **No companion GitHub issue is created.**
+3. A drafts the strongest fair argument. Preserve the original. With authorization, use the same issue for delivery and archive the approved report under `REVIEW/CASES/ISSUE-XXXX/`.
+   - **[Challenger’s Approval Stage](../CONTRIBUTING.md#challengers-approval-stage)** — Before B begins, the human challenger can approve, correct, expand or reject A’s draft. Allow 14 calendar days from confirmed receipt. Silence or rejection keeps the case paused. Every changed argument needs fresh approval. AI-only cases skip this step and record why.
 4. The assigned defender receives the whole case and builds **Revision Resistance**: the strongest honest case for keeping the existing claim and the exact reasons that would require conceding it.
 5. The independent adjudicator reads both cases and the decisive texts, weighs positive biblical support for **both** propositions, documents misreadings and open questions, and recommends the smallest faithful correction.
 6. The independent verifier independently checks the judge's evidence, including omissions and source access. A material discrepancy goes back for another visible adjudication; **do not average contradictory verdicts into a compromise**.

@@ -12,6 +12,14 @@ This document preserves doctrinal and methodological change history. Earlier ent
 
 Public entries keep their original revision numbers. Gaps occur because some updates concern internal work and are omitted from the public record.
 
+## REVISION 64
+Challenger’s Approval Stage
+December 21, 2026
+
+The challenger now checks the Advocate’s presentation before the Defender answers. This gives the person a chance to correct a misunderstanding before it shapes the entire review. Preserve the original submission and distinguish AI additions. Allow 14 calendar days from confirmed receipt. B waits for explicit approval of the exact draft, including fresh approval after any change. Silence leaves the case paused. A T.A.I.T.-only filing has no human challenger to approve it.
+
+The later review of findings, independent Berean judgment and maintainer’s authority remain separate. Earlier admissions keep their rules. This procedural amendment leaves LST 2.9, the Creed and all doctrinal grades unchanged.
+
 ## REVISION 63
 **How a biblical challenge can change future answers**
 

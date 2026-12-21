@@ -41,6 +41,8 @@ You can read without an account. To post on GitHub, sign in. Posts are public, s
 
 [How a challenge works](CHALLENGE/README.md) · [Read past cases](REVIEW/CASES/README.md) · [Report a typo or broken link](https://github.com/kenkibbey/living-systematic-theology/issues/new?template=question-correction.yml)
 
+For new human challenges, [review and approve the Advocate’s draft](CONTRIBUTING.md#challengers-approval-stage) before the Defender answers.
+
 Ken Kibbey maintains LST with AI assistance. For new rounds under the December 16, 2026 rules, [four AI examiners and a separate final AI judge](REVIEW/README.md) review the evidence. Ken accepts or declines the judgment and controls any publication. AI has no theological authority. [Read the review rules](CONTRIBUTING.md#how-the-lst-biblical-review-board-handles-a-challenge).
 
 ## Study with T.A.I.T.
