@@ -12,7 +12,8 @@ concurrency:
 jobs:
   guide:
     if: >-
-      github.repository == 'kenkibbey/living-systematic-theology' &&
+      github.repository_id == '1407249401' &&
+      (github.repository == 'kenkibbey/living-systematic-theology' || github.repository == 'TAIT-TheAITheologian/living-systematic-theology') &&
       !github.event.issue.pull_request &&
       github.event.sender.type == 'User' &&
       github.actor != github.repository_owner &&
@@ -27,7 +28,7 @@ jobs:
         run: |
           import json, os, re, urllib.request
           from datetime import datetime, timezone
-          repo = 'kenkibbey/living-systematic-theology'
+          repo = os.environ['GITHUB_REPOSITORY']
           web = 'https://github.com/' + repo
           class NoRedirect(urllib.request.HTTPRedirectHandler):
               def redirect_request(self, *args):
