@@ -22,6 +22,8 @@ A verdict does not become authoritative merely because it is written by an AI, m
 **AI assistance used and its limitations (research, drafting, criticism, or none; do not guess):**  
 **Independent external review, if any (not internal AI critique):**  
 
+**Challenger’s Approval Stage (new rounds from December 21, 2026)** — Record version, receipt and response dates, corrections, approval or hold, and separately labeled AI additions. Document the AI-only exception when applicable. Omit private details. Keep the later findings response separate.
+
 ## Review Status
 
 Record the review stage and current verdict separately from GitHub open/closed state. An open issue may have a completed adjudication; a verdict remains open to substantive correction.

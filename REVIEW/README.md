@@ -16,6 +16,7 @@
 ### A two-minute overview
 
 1. A person challenges the **exact current LST claim** and may use an AI of their choice to improve the case. **Role A — Challenger's Advocate** treats the person as the source of the challenge, reconstructs the **strongest fair biblical case for their issue against LST**, and distinguishes its own added research from the submitter's actual claims.
+   - **[Challenger’s Approval Stage](../CONTRIBUTING.md#challengers-approval-stage)** — Before B begins, the human challenger can approve, correct, expand or reject A’s draft. Allow 14 calendar days from confirmed receipt. Silence or rejection keeps the case paused. Every changed argument needs fresh approval. AI-only cases skip this step and record why.
 2. **The AI assigned Prompt B** defends current LST as strongly as Scripture honestly permits and must concede a real defeat.
 3. A **fresh, separately prompted AI** weighs the strongest arguments of both sides, **without being told to preserve LST**.
 4. A **different model in a fresh session** checks the adjudicator's source work, hidden assumptions, fairness, and conclusions.
@@ -60,7 +61,7 @@ Think of the process as a courtroom: **A is counsel for the challenger** (strong
 **Use five separate sessions for new rounds:**
 
 1. **Thread A:** Paste [Prompt A](PROMPT_A_CHALLENGE_ADVOCATE.md), then supply **your own original issue/draft, the exact challenged current LST text and version, Scripture, and source materials**. Ask for the strongest fair formulation of your case; inspect the result before submitting any issue. Your own words and AI additions must be distinguishable.
-2. **Thread B:** Paste [Prompt B](PROMPT_B_LST_DEFENDER.md), then supply **your original unedited challenge, current LST source and grades, and A's complete report**, plus relevant sources and prior public rebuttals. This thread builds the strongest honest retention case; it does not decide the verdict.
+2. **Thread B:** For Board rounds, include the approved draft and verified approval record or documented AI-only exception. Paste [Prompt B](PROMPT_B_LST_DEFENDER.md), then supply **your original unedited challenge, current LST source and grades, and A's complete report**, plus relevant sources and prior public rebuttals. This thread builds the strongest honest retention case; it does not decide the verdict.
 3. **Thread C:** Paste [Prompt C](PROMPT_C_INDEPENDENT_ADJUDICATOR.md), then supply **the original challenge, the current LST version, the full A and B reports, and the decisive source documents**. It independently checks the evidence and produces a provisional J1–J9 adjudication.
 4. **Thread D:** Paste [Prompt D](PROMPT_D_INDEPENDENT_VERIFIER.md), then supply **the original challenge, the current LST source, complete A, B and C reports, the relevant biblical/source texts and public prompt versions**. It independently checks the proposed judgment. Without access to decisive sources, it must label its result *incomplete*, not verified.
 5. **Thread E:** Follow [Berean’s two-stage instructions](PROMPT_E_BEREAN.md). Provide the original evidence first and seal the preliminary assessment before providing A–D’s reports and the response record.
